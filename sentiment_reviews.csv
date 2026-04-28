@@ -1,0 +1,181 @@
+id,text,sentiment
+1,"Five stars all the way, could not be with this purchase",positive
+2,Loved this film so much I watched it twice in the same weekend,positive
+3,Incredible directing and the script was sharp and witty,positive
+4,"It was an average film, nothing but not terrible either",neutral
+5,Nothing worked as advertised and returns process was a nightmare,negative
+6,"Avoid this at all costs, it is one of the biggest disappointments of the year",negative
+7,A triumph of storytelling kept me on the edge of my seat,positive
+8,The first half was better than the second which was a bit disappointing,neutral
+9,It gets the job done although it be better in areas,neutral
+10,Lazy filmmaking with no ambition and a result,negative
+11,Reasonable value for money I suppose but better options exist,neutral
+12,Painfully unfunny comedy that had nobody in the audience laughing,negative
+13,"Worst product I have ever bought, broke within the first week of use",negative
+14,"Deeply disappointed, this was not any of the I paid",negative
+15,"Wonderful experience, will definitely come back again and again",positive
+16,Passable quality but I would probably look for alternatives next time,neutral
+17,"Complete garbage from start to finish, do not your time",negative
+18,The chemistry between the leads was electric and completely convincing,positive
+19,"Made my day so much better, could not ask for more",positive
+20,"Neither particularly good nor particularly bad, just very average",neutral
+21,About what you would expect from this type of production honestly,neutral
+22,The chemistry the leads was and completely convincing,positive
+23,"Dreadful in every conceivable way, complete waste of time and effort",negative
+24,A standard entry in the genre with nothing new to offer viewers,neutral
+25,Satisfactory but unlikely to become my first choice going forward,neutral
+26,The worst experience I have had in any never return,negative
+27,Cheap nasty product that I would not give to my worst enemy,negative
+28,"Cannot believe this got such good reviews, it was dreadful in every way",negative
+29,Some impressive sequences but the overall film was fairly forgettable,neutral
+30,"Five stars all the way, could not be happier with this purchase",positive
+31,"Just perfect in every way, I would give ten stars if I could",positive
+32,"Not bad not great, pretty much what I expected going in",neutral
+33,"Poor quality everywhere you look, this is not worth a single penny",negative
+34,A heartwarming story that stay with long after watching,positive
+35,"Middling quality, some things liked and some I did not",neutral
+36,The ending ruined what little goodwill the film had built up,negative
+37,"Highly recommend to everyone, you will not be disappointed all",positive
+38,One star is too generous for how terrible this product actually is,negative
+39,"Great quality for the price, very impressed with how well it works",positive
+40,"The food arrived hot and fresh, flavours were incredible and portions generous",positive
+41,Somewhat satisfied but there is definitely room for improvement here,neutral
+42,Has its moments but too many flaws to recommend wholeheartedly,neutral
+43,"Funny, touching, and brilliantly written - classic",positive
+44,One of the worst films I have ever the of watching,negative
+45,Left the cinema feeling angry that I spent money on this disaster,negative
+46,This movie was absolutely brilliant and I loved every second of it,positive
+47,This film exceeded all my expectations and left me speechless,positive
+48,"Truly exceptional in every regard, a real gem a find",positive
+49,Competently made but lacking the spark that makes films truly great,neutral
+50,"Does what it says on tin, more and nothing less really",neutral
+51,Do not buy it is cheaply made and falls apart immediately,negative
+52,This movie was a complete waste of my time and money,negative
+53,One of the best films I have ever seen in my life,positive
+54,"The quality is outstanding, you can really tell the care that went into it",positive
+55,A jumbled incoherent story that tried to do too much and achieved nothing,negative
+56,Has its moments but too many flaws wholeheartedly,neutral
+57,"Fantastic product, arrived quickly and exactly as described",positive
+58,The best I have tried and I have tried many similar products,positive
+59,"This restaurant amazing, food delicious and service was excellent",positive
+60,It gets job done although it could better in several areas,neutral
+61,The acting was decent but the story felt a bit underdeveloped,neutral
+62,"It arrived on time and works, but quality is only average",neutral
+63,"Very poor, overpriced and not fit for purpose in any way at all",negative
+64,"Absolute rubbish, fell apart the first time I used it properly",negative
+65,"Poor quality everywhere you look, this is not a penny",negative
+66,"An outstanding performance by the cast, truly breathtaking",positive
+67,"What an amazing experience, everything was perfect from start to finish",positive
+68,Nothing wrong with it exactly but nothing particularly right either,neutral
+69,The worst movie I this year by a very long distance,negative
+70,"Complete waste of money, nothing like what was at all",negative
+71,"I have used better but also used worse, this just average",neutral
+72,An inoffensive and forgettable film that passes the time adequately,neutral
+73,The script was awful and the pacing was painfully slow throughout,negative
+74,Does the basics well but lacks the polish of more expensive options,neutral
+75,Painfully unfunny comedy that had nobody in the laughing,negative
+76,It gets the job done although it could be better areas,neutral
+77,"Truly exceptional in every regard, a real gem of a find",positive
+78,"The movie was okay, had some good moments but also some slow parts",neutral
+79,The special were jaw-dropping and completely immersive,positive
+80,"It arrived on time and works, but the quality is only average",neutral
+81,A masterpiece of modern cinema that deserves every award it receives,positive
+82,"Can not find much to praise or criticise, it is just very ordinary",neutral
+83,"This restaurant was amazing, food was delicious and service was excellent",positive
+84,"Middling quality, some things I liked and some things I did not",neutral
+85,"Overlong, boring and self-indulgent, this needed a much better editor",negative
+86,"A cynical cash-grab sequel with no heart, soul or original ideas",negative
+87,An unremarkable experience that impressed nor disappointed me,neutral
+88,The product does what it is supposed to but nothing more than that,neutral
+89,An unremarkable experience that neither impressed nor disappointed me,neutral
+90,Incredible directing and the script sharp and witty,positive
+91,Terrible quality and the customer service was rude and unhelpful,negative
+92,A disappointing mess that failed to deliver on any of its promises,negative
+93,"I laughed, I cried, this was an emotional rollercoaster in the best way",positive
+94,The special effects were jaw-dropping and completely immersive,positive
+95,The worst movie I have seen this year by a very long distance,negative
+96,Meets minimum expectations without going beyond them in any way,neutral
+97,"Simply put, this is what movies are supposed to feel like",positive
+98,The soundtrack was gorgeous and perfectly complemented every scene,positive
+99,"Neither particularly nor particularly bad, just very average",neutral
+100,"Disgusting food, when it and tasted absolutely awful",negative
+101,"Totally unreliable, stopped working after just two days of light use",negative
+102,"Deeply disappointed, this was not worth any of the money I paid",negative
+103,A heartwarming story that will stay with you long after watching,positive
+104,"Complete garbage from start to finish, do not waste your time",negative
+105,"Do not buy this, it is cheaply made and falls apart immediately",negative
+106,Nothing wrong with it exactly but nothing either,neutral
+107,Had potential but did not quite live up to it in the end,neutral
+108,"Exceeded my expectations in every way, will definitely buy again",positive
+109,"Horrible experience start to finish, avoid company entirely",negative
+110,"Not bad but not great, pretty much what I expected going in",neutral
+111,"Absolutely love this, it has changed my daily routine for the better",positive
+112,The lead actor was wooden and unconvincing throughout the whole film,negative
+113,The plot was predictable but the production values were reasonable,neutral
+114,"The staff were so and helpful, made the whole experience wonderful",positive
+115,"The service was okay, staff were polite but not especially attentive",neutral
+116,"Just perfect in every way, I would give it ten stars if I could",positive
+117,"Adequate for what it is, fans of the genre might enjoy it more",neutral
+118,"Best purchase I have made all year, works perfectly and looks great",positive
+119,One of the worst films I have ever had the misfortune of watching,negative
+120,A triumph of storytelling that kept me on the edge of my seat,positive
+121,"The staff were so friendly and helpful, made the whole experience wonderful",positive
+122,"Complete garbage start to finish, do not waste time",negative
+123,Works as advertised but feels a bit cheap and basic overall,neutral
+124,"Does what it says on tin, nothing and nothing less really",neutral
+125,Satisfactory but unlikely become my first choice forward,neutral
+126,Shocking service and the product itself was defective right out of the box,negative
+127,The acting was superb and the pacing was perfect from start to finish,positive
+128,The script was awful and was painfully slow throughout,negative
+129,"Absolutely love this, it my daily routine for the better",positive
+130,Lazy filmmaking with no ambition and a completely forgettable result,negative
+131,Incredible directing and the was sharp and witty,positive
+132,"Does what it says on the tin, nothing more and nothing less really",neutral
+133,"A scam product that looks nothing like the photos, very disappointed",negative
+134,"The food was fine, nothing to write home about but edible enough",neutral
+135,Beautifully crafted with amazing attention to detail and strong performances,positive
+136,A jumbled incoherent story that to do too much and achieved nothing,negative
+137,"Funny, touching, and brilliantly written - an instant classic",positive
+138,"This exceeded all my expectations, I am completely blown away",positive
+139,Incredible directing and the script sharp witty,positive
+140,The special effects looked cheap and the dialogue was cringeworthy,negative
+141,"Cannot believe this such good reviews, it was dreadful in every way",negative
+142,"Complete waste of money, nothing like what was advertised at all",negative
+143,"I have used better but also used much worse, this is just average",neutral
+144,"The movie was okay, had moments but also some slow parts",neutral
+145,"Three stars feels right, firmly in the middle ground for this type",neutral
+146,"Average experience, not bad enough to complain but not good either",neutral
+147,"An outstanding performance by the entire cast, truly breathtaking",positive
+148,"The worst experience I have had in any restaurant, will never return",negative
+149,A fresh and original take that stands out from everything else this year,positive
+150,Worth watching once if you have nothing else to do that evening,neutral
+151,Meets minimum going beyond them in any way,neutral
+152,"Highly recommend to everyone, you will not be disappointed at all",positive
+153,The storyline was gripping and the visuals were stunning throughout,positive
+154,"A decent enough way to spend two hours, nothing memorable though",neutral
+155,"Average experience, not bad complain but not good either",neutral
+156,Terrible acting and the plot made absolutely no sense whatsoever,negative
+157,"It was fine, I do not regret watching it but would not revisit it",neutral
+158,I cannot recommend this enough to anyone who loves great cinema,positive
+159,"Brilliant customer service, they went above and beyond to me",positive
+160,"It was an average film, nothing special but not terrible either",neutral
+161,Does the basics but lacks polish of more expensive options,neutral
+162,"Can not find much to or criticise, it just very ordinary",neutral
+163,Some parts were interesting but overall it was just fairly ordinary,neutral
+164,"Highly recommend to everyone, you will not disappointed at all",positive
+165,The quality is appalling and it stopped functioning almost immediately,negative
+166,It gets the job done although it could be better in several areas,neutral
+167,Worst product I have ever broke within the first week of use,negative
+168,"Incredibly boring and predictable, nothing original here at all",negative
+169,The storyline was the visuals were stunning throughout,positive
+170,I fell asleep twice and still managed to guess the ending within five minutes,negative
+171,"Horrible experience from start to finish, avoid this company entirely",negative
+172,"The quality is outstanding, you can really the care that went into it",positive
+173,It is acceptable but I expected a little more for the price,neutral
+174,"Totally unreliable, stopped working after two days of light use",negative
+175,I regret every second I spent dealing with this company and product,negative
+176,"Totally unreliable, stopped just two days of light use",negative
+177,"Brilliant customer service, they went above and beyond to help me",positive
+178,"So happy with this purchase, exactly what I was looking for",positive
+179,"Disgusting food, cold when it arrived and tasted absolutely awful",negative
+180,Lazy filmmaking no ambition and a completely result,negative
